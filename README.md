@@ -15,7 +15,7 @@ The evaluation framework incorporates three benchmark datasets across Urdu, Engl
 | :--- | :--- | ---: | :--- | :--- |
 | **Urdu** | MMHS11K_Dataset | 11,000 | **Hate:** 5,500; **Non-Hate:** 5,500 | [10.5281/zenodo.14787594](https://doi.org/10.5281/zenodo.14787594) |
 | **English** | MMHS150K | 149,823 | **Hate:** 36,969; **Non-Hate:** 112,854 | [https://gombru.github.io/2019/10/09/MMHS/](https://gombru.github.io/2019/10/09/MMHS/) |
-| **Arabic** | MAHED 2025 | 3,061 | **Hate:** 398; **Non-Hate:** 2,663 | [10.5281/zenodo.24715994](https://doi.org/10.5281/zenodo.24715994) |
+| **Arabic** | MAHED 2025 | 3,061 | **Hate:** 398; **Non-Hate:** 2,663 | [https://github.com/marsadlab/MAHED2025Dataset/tree/main/task3](https://github.com/marsadlab/MAHED2025Dataset/tree/main/task3) |
 
 > **Note:** Dataset licenses and terms of use are controlled by their respective dataset owners. The repository license applies to the code in this repository, not automatically to third-party datasets.
 
