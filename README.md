@@ -10,11 +10,12 @@ The repository contains Jupyter notebooks for developing, training, and evaluati
 
 The evaluation framework incorporates three benchmark datasets across Urdu, English, and Arabic to measure multimodal performance and cross-lingual generalization capabilities.
 
-| Language | Modalities | Samples | Class Distribution (Hate / Non-Hate) | DOI |
-| :--- | :--- | :--- | :--- | :--- |
-| **Urdu** | Multimodal (Text + Image) | 11,000 | **Hate:** 5,500 <br> **Non-Hate:** 5,500 | [https://doi.org/10.5281/zenodo.14787594](https://doi.org/10.5281/zenodo.14787594) |
-| **English** | Multimodal (Text + Image) | 149,823 | **Hate:** 36,969 <br> **Non-Hate:** 112,854 | [https://doi.org/10.5281/zenodo.24514024](https://doi.org/10.5281/zenodo.24514024) |
-| **Arabic** | Multimodal (Text + Image) | 3,061 | **Hate:** 398 <br> **Non-Hate:** 2,663 | [https://doi.org/10.5281/zenodo.24498806](https://doi.org/10.5281/zenodo.24498806) |
+
+| Language | Dataset Name | Samples | Class Distribution (Hate / Non-Hate) | DOI |
+| :--- | :--- | ---: | :--- | :--- |
+| **Urdu** | MMHS11K_Dataset | 11,000 | **Hate:** 5,500; **Non-Hate:** 5,500 | [10.5281/zenodo.14787594](https://doi.org/10.5281/zenodo.14787594) |
+| **English** | MMHS150K - Multimodal Hate Speech | 149,823 | **Hate:** 36,969; **Non-Hate:** 112,854 | [10.5281/zenodo.24514024](https://doi.org/10.5281/zenodo.24514024) |
+| **Arabic** | MAHED 2025 Task 3 – Arabic Multimodal Hate Speech Dataset | 3,061 | **Hate:** 398; **Non-Hate:** 2,663 | [10.5281/zenodo.24498806](https://doi.org/10.5281/zenodo.24498806) |
 
 > **Note:** Dataset licenses and terms of use are controlled by their respective dataset owners. The repository license applies to the code in this repository, not automatically to third-party datasets.
 
