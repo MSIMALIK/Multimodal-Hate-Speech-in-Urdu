@@ -13,7 +13,7 @@ The evaluation framework incorporates three benchmark datasets across Urdu, Engl
 | Language | Modalities | Samples | Class Distribution (Hate / Non-Hate) | DOI |
 | :--- | :--- | :--- | :--- | :--- |
 | **Urdu** | Multimodal (Text + Image) | 11,000 | **Hate:** 5,500 <br> **Non-Hate:** 5,500 | [MMHS11K - Urdu Multimodal Hate Speech Dataset](https://doi.org/10.5281/zenodo.14787594) |
-| **English** | Multimodal (Text + Image) | 149,823 | **Hate:** 36,969 <br> **Non-Hate:** 112,854 | [MMHS150K - Multimodal Hate Speech](https://doi.org/10.5281/zenodo.24514024) |
+| **English** | Multimodal (Text + Image) | 149,823 | **Hate:** 36,969 <br> **Non-Hate:** 112,854 | [MMHS150K - English Multimodal Hate Speech](https://doi.org/10.5281/zenodo.24514024) |
 | **Arabic** | Multimodal (Text + Image) | 3,061 | **Hate:** 398 <br> **Non-Hate:** 2,663 | [MAHED - Arabic Multimodal Hate Speech Dataset](https://doi.org/10.5281/zenodo.24498806) |
 
 > **Note:** Dataset licenses and terms of use are controlled by their respective dataset owners. The repository license applies to the code in this repository, not automatically to third-party datasets.
